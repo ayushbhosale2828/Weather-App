@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Theme Toggle -->
+        <div class="toggle">
+            <button id="themeBtn">🌙</button>
+        </div>
+
+        <h1>Weather App</h1>
+
+        <p class="date" id="date"></p>
+
+        <!-- Search -->
+        <div class="search">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name">
+
+            <button id="searchBtn">🔍</button>
+        </div>
+
+        <!-- Loading -->
+        <div class="loading" id="loading">
+            Loading...
+        </div>
+
+        <!-- Error -->
+        <div class="error" id="error">
+            City not found!
+        </div>
+
+        <!-- Weather -->
+        <div class="weather" id="weather">
+
+            <h2 id="cityName"></h2>
+
+            <!-- Weather Icon -->
+            <img id="weatherIcon" alt="Weather Icon">
+
+            <h1 id="temp"></h1>
+
+            <h3 id="condition"></h3>
+
+            <!-- Details -->
+            <div class="details">
+
+                <div class="card">
+
+                    <img
+                        src="https://cdn-icons-png.flaticon.com/512/4148/4148460.png"
+                        alt="Humidity">
+
+                    <div>
+                        <h4>Humidity</h4>
+                        <p id="humidity"></p>
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <img
+                        src="https://cdn-icons-png.flaticon.com/512/959/959711.png"
+                        alt="Wind">
+
+                    <div>
+                        <h4>Wind</h4>
+                        <p id="wind"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Extra Information -->
+            <div class="extra">
+
+                <p>
+                    Feels Like:
+                    <span id="feelsLike"></span>
+                </p>
+
+                <p>
+                    Sunrise:
+                    <span id="sunrise"></span>
+                </p>
+
+                <p>
+                    Sunset:
+                    <span id="sunset"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Current Location -->
+        <button id="locationBtn">
+            📍 Use My Location
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
